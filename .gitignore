@@ -1,0 +1,32 @@
+# Dependencies and build logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local preview artifacts and nested deploy git repository
+.preview/
+deploy/
+
+# Legacy prototype and unused raw/source media
+index.html
+Dark.jpg
+DarkBackRevert.jpg
+assets/img/bg-a-original.png
+assets/img2/img-0*.png
+assets/img2/img-0*.jpg
+assets/img2/img-1*.png
+assets/img2/img-1*.jpg
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
